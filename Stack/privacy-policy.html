@@ -106,7 +106,7 @@
 
             <header>
                 <h1>プライバシーポリシー</h1>
-                <p class="updated">最終更新日: 2026年8月17日</p>
+                <p class="updated">最終更新日: 2026年12月3日</p>
             </header>
 
             <section>
@@ -129,9 +129,10 @@
                 <ul>
                     <li>テキストおよびリンク</li>
                     <li>画像（設定した上限サイズまで。保存しない設定も選べます）</li>
-                    <li>ファイルのパス（ファイルの中身は保存しません）</li>
-                    <li>コピーした日時、コピー元アプリの識別子</li>
-                    <li>あなたが付けたタイトル、フォルダ、タグ</li>
+                    <li>ファイルのパスと、ファイル・フォルダの中身（設定した上限サイズまで。ほかの端末で貼り付けるため。保存しない設定も選べます）</li>
+                    <li>画像の中から読み取った文字（検索のため。読み取りは端末の中で行い、画像を外部に送ることはありません）</li>
+                    <li>コピーした日時、コピー元アプリの識別子、コピーした端末の名前と種類</li>
+                    <li>あなたが付けたタイトル、フォルダ</li>
                 </ul>
                 <p>
                     これらはアプリ専用領域（サンドボックス）に保存され、他のアプリからは読み取れません。
@@ -192,6 +193,27 @@
             </section>
 
             <section>
+                <h2>リンクのプレビューについて</h2>
+                <div class="card">
+                    <p>
+                        コピーしたリンクのページのタイトルと画像を表示するため、アプリはそのリンク先のサイトに<strong>あなたの端末から直接</strong>接続します。開発者のサーバーを経由することはありません。接続先のサイトには、通常の Web 閲覧と同様に IP アドレスなどが伝わります。
+                    </p>
+                    <p style="margin-top: 10px">
+                        ログインやパスワード再設定などの一度しか使えないリンクと、ローカルネットワークのアドレスには接続しません。読み込んだ結果は端末のキャッシュにのみ保存され、iCloud には同期されません。この機能は設定の「プライバシー」でオフにできます。
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2>共有拡張・ウィジェット・ショートカットについて</h2>
+                <div class="card">
+                    <p>
+                        iPhone・iPad の「共有」から StackHub に送った内容は、アプリと共有された端末内の保存領域に一時的に置かれ、次にアプリを開いたときに履歴へ追加されます。ウィジェットは、同じ領域にある最近の履歴を表示するだけです。ショートカット App のアクションは、あなたが実行したときにだけ履歴を読み書きします。いずれも外部へ通信することはありません。
+                    </p>
+                </div>
+            </section>
+
+            <section>
                 <h2>購入処理について</h2>
                 <p>
                     アプリ内購入の管理には RevenueCat, Inc.
@@ -246,7 +268,7 @@
 
             <header>
                 <h1>Privacy Policy</h1>
-                <p class="updated">Last updated: August 17, 2026</p>
+                <p class="updated">Last updated: December 3, 2026</p>
             </header>
 
             <section>
@@ -270,12 +292,21 @@
                         Images, up to the size limit you choose (storing images can
                         be turned off entirely)
                     </li>
-                    <li>File paths — never the contents of those files</li>
                     <li>
-                        The time of the copy and the identifier of the app it came
-                        from
+                        File paths and the contents of copied files and folders, up
+                        to the size limit you choose, so they can be pasted on your
+                        other devices (this can be turned off entirely)
                     </li>
-                    <li>Titles, folders and tags you add yourself</li>
+                    <li>
+                        Text read from images, so they can be found by searching.
+                        The reading happens on your device; images are never sent
+                        anywhere for it
+                    </li>
+                    <li>
+                        The time of the copy, the identifier of the app it came
+                        from, and the name and kind of the device it was copied on
+                    </li>
+                    <li>Titles and folders you add yourself</li>
                 </ul>
                 <p>
                     This data lives in the app's sandbox container and is not readable
@@ -340,6 +371,39 @@
                         Without Full Access the keyboard cannot read the history, so
                         pasting will not work. If you do not use the keyboard, the
                         permission is not needed at all.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Link previews</h2>
+                <div class="card">
+                    <p>
+                        To show the title and picture of a page you copied a link to,
+                        the app connects to that site <strong>directly from your
+                        device</strong>, never through a server of the developer's.
+                        As with any web browsing, the site sees your IP address.
+                    </p>
+                    <p style="margin-top: 10px">
+                        One-time links such as sign-in and password reset links, and
+                        addresses on your local network, are never opened. Previews
+                        are kept only in your device's cache and are not synced to
+                        iCloud. You can turn this off under Privacy in the settings.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Share extension, widget and Shortcuts</h2>
+                <div class="card">
+                    <p>
+                        What you send to StackHub from the share sheet on iPhone and
+                        iPad is held briefly in storage on your device shared with the
+                        app, and added to your history the next time you open it. The
+                        widget only shows recent history from that same storage.
+                        Shortcuts actions read or add to your history only when you
+                        run them. None of these connect to anything outside your
+                        device.
                     </p>
                 </div>
             </section>
