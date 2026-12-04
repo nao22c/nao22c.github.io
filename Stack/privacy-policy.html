@@ -48,6 +48,27 @@
                 font-weight: 800;
                 margin-bottom: 8px;
             }
+            .table-wrap {
+                overflow-x: auto;
+                margin-top: 10px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 0.9rem;
+            }
+            th,
+            td {
+                border: 1px solid var(--border);
+                padding: 8px 10px;
+                text-align: left;
+                vertical-align: top;
+                line-height: 1.6;
+            }
+            th {
+                background: var(--card);
+                font-weight: 600;
+            }
             .updated {
                 color: var(--sub);
                 font-size: 0.85rem;
@@ -106,7 +127,7 @@
 
             <header>
                 <h1>プライバシーポリシー</h1>
-                <p class="updated">最終更新日: 2026年12月3日</p>
+                <p class="updated">最終更新日: 2026年12月4日</p>
             </header>
 
             <section>
@@ -178,13 +199,13 @@
                         フルアクセスは、<strong
                             >StackHub アプリ本体が保存した履歴を読み出すためだけに使用します。</strong
                         >
-                        キーボードが必要とするのは、アプリと共有された端末内の保存領域への読み取りアクセスのみです。
+                        キーボードは、アプリと共有された端末内の保存領域から履歴を読み出します。同じ領域に記録するのは、キーボードを最後に表示した日時と、キーボードから貼り付けた回数の 2 つだけです。キーボードの設定が済んだかをアプリが判断して案内を消すためと、レビューをお願いする時期を決めるために使い、端末の外へ送ることはありません。
                     </p>
                     <p style="margin-top: 10px">
                         このキーボードは、<strong
                             >あなたが入力した文字を記録、保存、送信することは一切ありません。</strong
                         >
-                        キーボードから外部のサーバーへ通信することもありません。キーボードが行う書き込みは、あなたが履歴の項目を選んだときに、その内容を入力欄へ挿入することだけです。
+                        キーボードから外部のサーバーへ通信することもありません。入力欄への書き込みは、あなたが履歴の項目を選んだときに、その内容を挿入することだけです。
                     </p>
                     <p style="margin-top: 10px">
                         フルアクセスを許可しない場合、キーボードは履歴を読み出せないため貼り付け機能は動作しません。キーボードを使わない場合、この許可は不要です。
@@ -208,9 +229,22 @@
                 <h2>共有拡張・ウィジェット・ショートカットについて</h2>
                 <div class="card">
                     <p>
-                        iPhone・iPad の「共有」から StackHub に送った内容は、アプリと共有された端末内の保存領域に一時的に置かれ、次にアプリを開いたときに履歴へ追加されます。ウィジェットは、同じ領域にある最近の履歴を表示するだけです。ショートカット App のアクションは、あなたが実行したときにだけ履歴を読み書きします。いずれも外部へ通信することはありません。
+                        iPhone・iPad の「共有」から StackHub に送った内容は、アプリと共有された端末内の保存領域に一時的に置かれ、次にアプリを開いたときに履歴へ追加されます。ウィジェットは、同じ領域にある最近の履歴を表示します。項目をタップするとアプリが開き、その項目をコピーします。ショートカット App のアクションは、あなたが実行したときにだけ履歴を読み書きします。いずれも外部へ通信することはありません。
                     </p>
                 </div>
+            </section>
+
+            <section>
+                <h2>外部送信について</h2>
+                <p>
+                    電気通信事業法の「外部送信規律」に基づき、本アプリが利用者の端末から外部へ送る情報を公表します。
+                </p>
+                <div class="table-wrap"><table>
+                    <tr><th>送信先（事業者）</th><th>送信される情報</th><th>利用目的</th></tr>
+                    <tr><td>RevenueCat（RevenueCat, Inc.）</td><td>アプリが自動生成する匿名の識別子、Apple が発行するレシート情報、購入履歴と購入状況、端末と OS・アプリのバージョンの情報</td><td>アプリ内購入の確認、プレミアムの判定と購入の復元</td></tr>
+                    <tr><td>あなたがコピーしたリンクの Web サイト（各サイトの運営者）</td><td>リンクの URL、IP アドレス、端末と OS の情報（通常の Web 閲覧と同じもの）</td><td>リンクのページのタイトルと画像の表示（設定の「プライバシー」でオフにできます）</td></tr>
+                    <tr><td>iCloud（Apple Inc.）</td><td>履歴の内容（テキスト・リンク・画像・ファイルなど）。あなたの iCloud アカウントの非公開の領域に保存されます</td><td>あなたの端末どうしでの履歴の同期（iCloud がオンの場合）</td></tr>
+                </table></div>
             </section>
 
             <section>
@@ -268,7 +302,7 @@
 
             <header>
                 <h1>Privacy Policy</h1>
-                <p class="updated">Last updated: December 3, 2026</p>
+                <p class="updated">Last updated: December 4, 2026</p>
             </header>
 
             <section>
@@ -354,8 +388,11 @@
                             >reading the history that the StackHub app itself
                             saved.</strong
                         >
-                        The only thing the keyboard needs is read access to the
-                        on-device storage it shares with the app.
+                        The keyboard reads your history from the on-device storage it
+                        shares with the app. The only things it records there are when
+                        it was last shown and how many entries were pasted from it, so
+                        the app can tell that setup is done and hide its guide, and
+                        choose when to ask for a rating. Neither leaves your device.
                     </p>
                     <p style="margin-top: 10px">
                         The keyboard
@@ -364,8 +401,8 @@
                             type.</strong
                         >
                         It makes no network connections of any kind. The only thing it
-                        ever writes is the entry you pick, inserted into the text field
-                        you are typing in.
+                        ever writes into the text field you are typing in is the entry
+                        you pick.
                     </p>
                     <p style="margin-top: 10px">
                         Without Full Access the keyboard cannot read the history, so
@@ -400,12 +437,28 @@
                         What you send to StackHub from the share sheet on iPhone and
                         iPad is held briefly in storage on your device shared with the
                         app, and added to your history the next time you open it. The
-                        widget only shows recent history from that same storage.
+                        widget shows recent history from that same storage; tapping an
+                        entry opens the app, which copies it.
                         Shortcuts actions read or add to your history only when you
                         run them. None of these connect to anything outside your
                         device.
                     </p>
                 </div>
+            </section>
+
+            <section>
+                <h2>Information sent outside your device</h2>
+                <p>
+                    Published under Japan's Telecommunications Business Act
+                    (external transmission rules): what the app sends from your
+                    device, to whom, and why.
+                </p>
+                <div class="table-wrap"><table>
+                    <tr><th>Recipient</th><th>Information sent</th><th>Purpose</th></tr>
+                    <tr><td>RevenueCat (RevenueCat, Inc.)</td><td>An anonymous identifier generated by the app, the Apple-issued receipt, purchase history and status, device, OS and app version</td><td>Validating in-app purchases, checking Premium and restoring purchases</td></tr>
+                    <tr><td>The websites of links you copy (each site's operator)</td><td>The link's URL, your IP address, device and OS information (the same as any web browsing)</td><td>Showing the page title and image for the link (can be turned off under Privacy in the settings)</td></tr>
+                    <tr><td>iCloud (Apple Inc.)</td><td>Your history (text, links, images, files and so on), stored in the private area of your own iCloud account</td><td>Syncing your history between your own devices (when iCloud is on)</td></tr>
+                </table></div>
             </section>
 
             <section>
