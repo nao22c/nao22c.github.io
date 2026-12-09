@@ -33,5 +33,6 @@ app-ads.txtがgoogleに認識されるようにリポジトリの直下におき
 | notedentaku | ノート電卓 | https://apps.apple.com/jp/app/%E3%83%8E%E3%83%BC%E3%83%88%E9%9B%BB%E5%8D%93/id6778825758 | https://apps.apple.com/us/app/note-dentaku/id6778825758 |
 | finance-tracker | 世界の株価~Tracker~ | https://apps.apple.com/jp/app/%E4%B8%96%E7%95%8C%E3%81%AE%E6%A0%AA%E4%BE%A1-tracker/id6780177684 | https://apps.apple.com/us/app/finance-tracker-world/id6780177684 |
 | Stack | StackHub（Mac） | https://apps.apple.com/jp/app/stackhub-%E3%82%AF%E3%83%AA%E3%83%83%E3%83%97%E3%83%9C%E3%83%BC%E3%83%89%E6%95%B4%E7%90%86/id6801430349 | https://apps.apple.com/us/app/stackhub-organize-clipboard/id6801430349 |
+| pill-counter | Pill Lens | https://apps.apple.com/jp/app/id6778230683 | https://apps.apple.com/us/app/pill-lens-dispensing-check/id6778230683 |
 
-未リリース（リンクなし）：pill-counter, CardSommelier, timemachine, Log_Film, tonebase, TripCanvas, memocal, Ashiato
+未リリース（リンクなし）：CardSommelier, timemachine, Log_Film, tonebase, TripCanvas, memocal, Ashiato
