@@ -98,6 +98,27 @@
                 border-top: 1px solid var(--border);
                 margin-top: 40px;
             }
+            .table-wrap {
+                overflow-x: auto;
+                margin-top: 10px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                font-size: 0.9rem;
+            }
+            th,
+            td {
+                border: 1px solid var(--border);
+                padding: 8px 10px;
+                text-align: left;
+                vertical-align: top;
+                line-height: 1.6;
+            }
+            th {
+                background: var(--bg);
+                font-weight: 600;
+            }
         </style>
     </head>
     <body>
@@ -106,7 +127,7 @@
 
             <header>
                 <h1>プライバシーポリシー</h1>
-                <p class="updated">最終更新日: 2026年11月27日</p>
+                <p class="updated">最終更新日: 2026年12月11日</p>
             </header>
 
             <section>
@@ -151,6 +172,25 @@
             </section>
 
             <section>
+                <h2>3-2. 外部送信について</h2>
+                <div class="card">
+                    <p>
+                        電気通信事業法の「外部送信規律」に基づき、本アプリが利用者の端末から外部へ送る情報を公表します。
+                    </p>
+                    <div class="table-wrap"><table>
+                        <tr><th>送信先（事業者）</th><th>送信される情報</th><th>利用目的</th></tr>
+                        <tr><td>Google AdMob（Google LLC）</td><td>広告識別子（IDFA。トラッキングを許可した場合のみ）、IP アドレス、端末と OS・アプリの情報、広告の表示やタップの記録</td><td>無料版での広告の配信、広告の効果の測定、不正の防止</td></tr>
+                        <tr><td>RevenueCat（RevenueCat, Inc.）</td><td>アプリが自動で作る匿名の識別子、Apple が発行するレシート情報、購入履歴と購入状況、端末と OS・アプリのバージョンの情報</td><td>アプリ内購入の確認、プレミアムの判定と購入の復元</td></tr>
+                        <tr><td>iCloud（Apple Inc.）</td><td>学習記録（解いた問題と正誤、解いた日時、ブックマーク、途中まで解いた試験の解答）。あなたの iCloud アカウントの非公開の領域に保存されます</td><td>あなたの端末どうしでの学習記録の同期（iCloud にサインインしている場合）</td></tr>
+                        <tr><td>出典のページの Web サイト（官公庁など各サイトの運営者）</td><td>ページの URL、IP アドレス、端末と OS の情報（通常の Web 閲覧と同じもの）</td><td>法改正メモ・要点まとめの出典のページの表示（リンクをタップしたときだけ）</td></tr>
+                    </table></div>
+                    <p style="margin-top: 10px">
+                        プレミアムでは広告を読み込まないため、広告の配信のための送信（Google AdMob）は行いません。
+                    </p>
+                </div>
+            </section>
+
+            <section>
                 <h2>4. 通知について</h2>
                 <div class="card">
                     <p>
@@ -163,7 +203,13 @@
                 <h2>5. 広告について</h2>
                 <div class="card">
                     <p>
-                        無料版では広告を表示します。パーソナライズ広告の利用について App Tracking Transparency の確認が表示されます。許可しない場合も広告は表示されますが、パーソナライズはされません。設定はいつでも端末側で変更できます。学習記録が、当方から広告に使われることはありません。プレミアムでは広告は表示されません。
+                        無料版では広告を表示します。はじめに使うとき、パーソナライズ広告のために広告識別子を使ってよいかをたずねる確認（App Tracking Transparency）が表示されます。許可しない場合も広告は表示されますが、あなたに合わせた広告にはなりません。広告の数も変わりません。
+                    </p>
+                    <p style="margin-top: 10px">
+                        あとから変えるときは、iPhone の「設定」→「プライバシーとセキュリティ」→「トラッキング」で、FPポケットのスイッチを切り替えてください。
+                    </p>
+                    <p style="margin-top: 10px">
+                        学習記録が、当方から広告に使われることはありません。プレミアムでは広告は表示されず、トラッキングの確認も表示しません。
                     </p>
                 </div>
             </section>
