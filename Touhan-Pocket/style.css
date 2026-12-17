@@ -1,0 +1,67 @@
+:root {
+    --accent: #0f7b6c;
+    --accent-soft: #e3f2ef;
+    --bg: #f6f7f6;
+    --card: #ffffff;
+    --text: #1c1f1e;
+    --sub: #636a68;
+    --border: rgba(0, 0, 0, 0.09);
+    --link: #0b6b5e;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --accent: #3cc2ad;
+        --accent-soft: #15302b;
+        --bg: #111413;
+        --card: #1b1f1e;
+        --text: #eef1f0;
+        --sub: #a3aba9;
+        --border: rgba(255, 255, 255, 0.12);
+        --link: #5fd4c1;
+    }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.8;
+    padding: 0 16px 60px;
+}
+.container { max-width: 680px; margin: 0 auto; }
+.nav { padding: 20px 0 0; font-size: 0.95rem; }
+a { color: var(--link); }
+.nav a { text-decoration: none; }
+header { padding: 36px 0 24px; }
+header.hero { text-align: center; padding-top: 48px; }
+.badge {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 84px; height: 84px; border-radius: 20px;
+    background: var(--accent); color: #fff;
+    font-size: 1.5rem; font-weight: 800; letter-spacing: 0.04em;
+    margin-bottom: 16px;
+}
+h1 { font-size: 1.7rem; font-weight: 800; line-height: 1.4; }
+.lead { margin-top: 12px; color: var(--sub); }
+.updated { color: var(--sub); font-size: 0.85rem; margin-top: 6px; }
+.status {
+    display: inline-block; margin-top: 18px; padding: 6px 14px;
+    border-radius: 999px; background: var(--accent-soft); color: var(--accent);
+    font-size: 0.9rem; font-weight: 600;
+}
+section { margin-top: 32px; }
+h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); }
+h3 { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.card + .card { margin-top: 10px; }
+.card p + p, .card p + ul, .card ul + p { margin-top: 10px; }
+ul { padding-left: 1.3em; }
+li + li { margin-top: 6px; }
+.note { font-size: 0.9rem; color: var(--sub); }
+.table-wrap { overflow-x: auto; margin-top: 10px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; line-height: 1.6; }
+th { background: var(--accent-soft); font-weight: 600; }
+.links { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: center; font-size: 0.95rem; }
+footer { text-align: center; color: var(--sub); font-size: 0.85rem; padding-top: 28px; border-top: 1px solid var(--border); margin-top: 40px; }
+.table-wrap + p { margin-top: 10px; }
