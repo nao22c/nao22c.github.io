@@ -106,7 +106,7 @@
 
             <header>
                 <h1>プライバシーポリシー</h1>
-                <p class="updated">最終更新日: 2026年11月18日</p>
+                <p class="updated">最終更新日: 2026年12月21日</p>
             </header>
 
             <section>
@@ -116,7 +116,7 @@
                         Pill Lens（以下「本アプリ」）は、写真やカメラの映像から錠剤・カプセルの数を数えるアプリです。本ポリシーでは、本アプリが何を取得し、何のために使い、利用者にどのような選択肢があるかを説明します。
                     </p>
                     <p style="margin-top: 10px">
-                        本アプリにアカウントはありません。撮影・選択した写真、数えた結果、検索した刻印が、当方のサーバーに送信されることはありません。
+                        本アプリにアカウントはありません。撮影・選択した写真、数えた結果、検索した刻印が、当方のサーバーに送信されることはありません。ただし、数え間違いを直した写真を、利用者が自分で選んで提供したときだけ、その写真を送ります（第 5 項）。
                     </p>
                 </div>
             </section>
@@ -125,8 +125,10 @@
                 <h2>2. 取得する情報</h2>
                 <div class="card">
                     <ul>
-                        <li><strong>カメラの映像・写真</strong> — 錠剤を数えるため。数える処理はすべて端末内で行い、外部へ送信しません。</li>
+                        <li><strong>カメラの映像・写真</strong> — 錠剤を数えるため。数える処理はすべて端末内で行い、外部へ送信しません（提供を選んだ写真を除く。第 5 項）。</li>
                         <li><strong>鑑査・計数の履歴</strong>（印を付けた写真・錠数・日時、鑑査では入力した薬の名前・処方の数量・各項目の結果）— あとから見返すため。端末内にのみ保存し、当方が受け取ることはありません。CSV に書き出したファイルは、利用者が選んだ保存先・共有先に渡ります。患者さんの情報は入力しないでください。</li>
+                        <li><strong>棚卸しのリスト</strong>（医薬品・カセット番号・錠数・備考・数えたときの写真）— 棚卸しの記録のため。端末内にのみ保存し、当方が受け取ることはありません。CSV・PDF に書き出したファイルは、利用者が選んだ保存先・共有先に渡ります。</li>
+                        <li><strong>提供された写真</strong> — 利用者が選んだときだけ。錠剤を数える仕組みの改善のため（第 5 項）。</li>
                         <li><strong>広告識別子・利用状況</strong> — 無料版での広告の表示と効果測定のため（第 4 項）。</li>
                         <li><strong>購入状況</strong> — 広告の非表示と、他の端末での購入の復元のため。</li>
                     </ul>
@@ -143,6 +145,7 @@
                         <li><a href="https://policies.google.com/technologies/partner-sites">Google AdMob</a> — 無料版での広告配信</li>
                         <li><a href="https://www.revenuecat.com/privacy">RevenueCat</a> — 購入の管理（匿名のユーザー ID と購入情報）</li>
                         <li>Apple App Store — 決済処理。カード情報を当方が受け取ることはありません。</li>
+                        <li><a href="https://firebase.google.com/support/privacy">Google Firebase</a>（Google LLC）— 提供された写真の受け取りと保存（第 5 項）。写真を提供したときだけ使い、その通信で匿名の ID と IP アドレスが Google に届きます。</li>
                     </ul>
                 </div>
             </section>
@@ -157,16 +160,35 @@
             </section>
 
             <section>
-                <h2>5. 保存期間と削除</h2>
+                <h2>5. 写真の提供について</h2>
                 <div class="card">
                     <p>
-                        履歴は端末内にのみ保存されます。保存期間は「設定 → 鑑査・計数の保存期間」で「保存しない・1日・7日・1か月・無期限」から選べ（初期設定は 1 か月）、期間を過ぎた履歴は自動で削除されます。履歴画面からいつでも削除でき、アプリを削除するとすべて消えます。当方のサーバーには保存していないため、当方で削除すべきデータはありません。
+                        数え間違いを直したとき、その写真を計数の改善のために提供するかを結果画面でおたずねします。提供は任意で、写真 1 枚ごとに、確認画面で利用者が「送る」を押したときだけ送ります。提供しなくても、本アプリの機能はすべて使えます。「設定 → 計数の改善のための写真 → 数を直したときに案内する」をオフにすると、おたずねしなくなります。
+                    </p>
+                    <ul style="margin-top: 8px">
+                        <li><strong>送るもの</strong> — 確認画面に表示した写真（写っている文字を端末内で自動でぼかし、長い辺を 1280 ピクセルに縮めたもの）、直したあとの錠剤の位置、錠数（見つけた数・追加した数・削除した数）、ぼかした箇所の数、写真の大きさ、送った日付、アプリのバージョンと OS の種類。送信には、アプリが作る匿名の ID（提供者 ID）を使います。</li>
+                        <li><strong>送らないもの</strong> — 氏名・メールアドレス・アカウント、端末の情報、撮影した場所と日時（写真の Exif 情報は付けません）、鑑査で入力した薬の名前や数量。</li>
+                        <li><strong>使い道</strong> — 錠剤を数えるモデルの学習と精度の確かめにだけ使います。広告には使わず、第三者に提供・販売しません。学習に使う前に、当方がすべての写真を目で確かめ、個人の情報が読み取れる写真は削除します。</li>
+                        <li><strong>保存先と期間</strong> — Google Firebase のサーバーに保存し、アプリからは本人も含めて読み出せません。計数のモデルの開発に使う間保存します。</li>
+                        <li><strong>削除</strong> — 「設定 → 計数の改善のための写真 → 送った写真を削除」で、送った写真をすべてサーバーから削除でき、以後の学習には使いません。アプリを削除したあとは、設定に表示される提供者 ID を添えて末尾の窓口にご連絡ください。ただし、すでに学習を終えたモデルから、個々の写真の影響を取り除くことはできません。</li>
+                    </ul>
+                    <p style="margin-top: 10px">
+                        ぼかしは自動のため、文字が残ることがあります。患者さんの氏名などが読み取れないことを、確認画面で確かめてから送ってください。
                     </p>
                 </div>
             </section>
 
             <section>
-                <h2>6. 子どもの利用について</h2>
+                <h2>6. 保存期間と削除</h2>
+                <div class="card">
+                    <p>
+                        履歴は端末内にのみ保存されます。保存期間は「設定 → 鑑査・計数の保存期間」で「保存しない・1日・7日・1か月・無期限」から選べ（初期設定は 1 か月）、期間を過ぎた履歴は自動で削除されます。履歴画面からいつでも削除でき、アプリを削除するとすべて消えます。履歴は当方のサーバーには保存していません。提供された写真の削除は第 5 項のとおりです。
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2>7. 子どもの利用について</h2>
                 <div class="card">
                     <p>
                         本アプリは 13 歳未満の子どもを対象としておらず、意図的にその個人情報を取得することはありません。
@@ -175,7 +197,7 @@
             </section>
 
             <section>
-                <h2>7. 本ポリシーの変更</h2>
+                <h2>8. 本ポリシーの変更</h2>
                 <div class="card">
                     <p>
                         重要な変更を行う場合は、本ページ冒頭の日付を更新し、変更の適用前にアプリ内でお知らせします。
@@ -184,7 +206,7 @@
             </section>
 
             <section>
-                <h2>8. お問い合わせ</h2>
+                <h2>9. お問い合わせ</h2>
                 <div class="card">
                     <p><a href="mailto:nao22c@icloud.com">nao22c@icloud.com</a></p>
                 </div>
@@ -194,7 +216,7 @@
 
             <header>
                 <h1>Privacy Policy</h1>
-                <p class="updated">Last updated: November 18, 2026</p>
+                <p class="updated">Last updated: December 21, 2026</p>
             </header>
 
             <section>
@@ -204,7 +226,7 @@
                         Pill Lens (“the app”) counts tablets and capsules in photos and in the live camera view. This policy explains what the app collects, why, and what choices you have.
                     </p>
                     <p style="margin-top: 10px">
-                        The app has no accounts. The photos you take or choose, your counts and the imprints you search for are never sent to our servers.
+                        The app has no accounts. The photos you take or choose, your counts and the imprints you search for are never sent to our servers, except a photo you choose to give after correcting a count (section 5).
                     </p>
                 </div>
             </section>
@@ -213,8 +235,10 @@
                 <h2>2. What we collect</h2>
                 <div class="card">
                     <ul>
-                        <li><strong>Camera images and photos</strong> — to count pills. All counting runs on your device; nothing is uploaded.</li>
+                        <li><strong>Camera images and photos</strong> — to count pills. All counting runs on your device; nothing is uploaded unless you choose to give a photo (section 5).</li>
                         <li><strong>Check and count history</strong> (the photo with its marks, the count and the time; for a dispensing check also the drug name you typed, the prescribed quantity and each result) — so you can look back at past checks. Stored only on your device; we never receive it. A CSV file you export goes only where you choose to save or share it. Please do not enter patient information.</li>
+                        <li><strong>Stock-take lists</strong> (drugs, cassette numbers, counts, notes and the photos taken while counting) — to keep your stock-take records. Stored only on your device; we never receive them. CSV and PDF files you export go only where you choose.</li>
+                        <li><strong>Photos you give</strong> — only when you choose to, to improve the pill counter (section 5).</li>
                         <li><strong>Advertising identifiers and usage data</strong> — to show and measure ads in the free version (see section 4).</li>
                         <li><strong>Purchase status</strong> — to remove ads and restore your purchase on your other devices.</li>
                     </ul>
@@ -231,6 +255,7 @@
                         <li><a href="https://policies.google.com/technologies/partner-sites">Google AdMob</a> — advertising in the free version</li>
                         <li><a href="https://www.revenuecat.com/privacy">RevenueCat</a> — purchase management (an anonymous user ID and purchase information)</li>
                         <li>Apple App Store — payment processing. We never see your card details.</li>
+                        <li><a href="https://firebase.google.com/support/privacy">Google Firebase</a> (Google LLC) — receiving and storing photos you give (section 5). Used only when you give a photo; Google receives an anonymous ID and your IP address with that connection.</li>
                     </ul>
                 </div>
             </section>
@@ -245,16 +270,35 @@
             </section>
 
             <section>
-                <h2>5. Keeping and deleting data</h2>
+                <h2>5. Giving photos</h2>
                 <div class="card">
                     <p>
-                        Your history is stored only on your device. Choose how long it is kept under Settings → Keep checks and counts: Don't save, 1 day, 7 days, 1 month (the default) or Forever; older history is removed automatically. You can delete it at any time on the History screen, and deleting the app removes it all. We do not store your data on our servers, so there is nothing for us to delete.
+                        When you correct a count, the result screen asks whether you would like to give that photo to improve the counter. It is optional: each photo is sent only when you tap Send on the review screen, and every feature works without it. To stop being asked, turn off Settings → Photos for improving the counter → Offer after I fix a count.
+                    </p>
+                    <ul style="margin-top: 8px">
+                        <li><strong>What is sent</strong> — the photo shown on the review screen (text in it blurred automatically on your device, scaled to 1280 pixels on the long side), where the pills are after your corrections, the counts (found, added and removed), the number of blurred areas, the image size, the date sent, the app version and the operating system. An anonymous ID created by the app (your contributor ID) is used for sending.</li>
+                        <li><strong>What is not sent</strong> — your name, email address or any account, device information, where and when the photo was taken (no Exif data is attached), and the drug names or quantities you entered for a check.</li>
+                        <li><strong>How it is used</strong> — only to train and test the pill-counting model. It is never used for advertising, and never shared with or sold to anyone else. We look at every photo before training and delete any in which personal information can be read.</li>
+                        <li><strong>Where and how long</strong> — stored on Google Firebase servers; nobody, including you, can read it back through the app. Kept for as long as it is used to develop the counting model.</li>
+                        <li><strong>Deleting</strong> — Settings → Photos for improving the counter → Delete the photos I sent removes every photo you sent from the server, and they are no longer used for training. If you have deleted the app, write to the contact below with the contributor ID shown in Settings. A model that has already been trained cannot have the effect of an individual photo removed.</li>
+                    </ul>
+                    <p style="margin-top: 10px">
+                        Blurring is automatic and may miss some text. Before sending, check on the review screen that no patient names or other personal details can be read.
                     </p>
                 </div>
             </section>
 
             <section>
-                <h2>6. Children</h2>
+                <h2>6. Keeping and deleting data</h2>
+                <div class="card">
+                    <p>
+                        Your history is stored only on your device. Choose how long it is kept under Settings → Keep checks and counts: Don't save, 1 day, 7 days, 1 month (the default) or Forever; older history is removed automatically. You can delete it at any time on the History screen, and deleting the app removes it all. We do not keep your history on our servers. For photos you gave, see section 5.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2>7. Children</h2>
                 <div class="card">
                     <p>
                         The app is not directed at children under 13, and we do not knowingly collect their personal data.
@@ -263,7 +307,7 @@
             </section>
 
             <section>
-                <h2>7. Changes</h2>
+                <h2>8. Changes</h2>
                 <div class="card">
                     <p>
                         If this policy changes materially, we will update the date at the top of this page and notify you in the app before the change takes effect.
@@ -272,7 +316,7 @@
             </section>
 
             <section>
-                <h2>8. Contact</h2>
+                <h2>9. Contact</h2>
                 <div class="card">
                     <p><a href="mailto:nao22c@icloud.com">nao22c@icloud.com</a></p>
                 </div>
