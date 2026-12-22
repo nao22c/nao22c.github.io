@@ -1,6 +1,6 @@
 {
   "currentIncomeYear" : 2026,
-  "dataVersion" : "2026-10-01",
+  "dataVersion" : "2026-12-22",
   "employmentInsurance" : {
     "leave" : {
       "childcareHighDays" : 180,
@@ -823,7 +823,7 @@
   },
   "schemaVersion" : 1,
   "socialInsurance" : {
-    "basicPensionFullAnnual" : 816000,
+    "basicPensionFullAnnual" : 847300,
     "careRate" : 0.0162,
     "childSupportRate" : 0.0023,
     "dependentIncomeCeiling" : 1300000,
