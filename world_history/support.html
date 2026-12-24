@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support – Atlas of Ages | サポート – めぐる世界史</title>
+<link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var lang = null;
+  try { lang = localStorage.getItem('atlas-of-ages-lang'); } catch (e) {}
+  if (!lang) lang = /^ja/i.test(navigator.language || '') ? 'ja' : 'en';
+  document.documentElement.lang = lang;
+})();
+function toggleLang() {
+  var lang = document.documentElement.lang === 'ja' ? 'en' : 'ja';
+  document.documentElement.lang = lang;
+  try { localStorage.setItem('atlas-of-ages-lang', lang); } catch (e) {}
+}
+</script>
+</head>
+<body>
+<div class="container">
+<div class="nav"><a href="index.html" data-lang="en">← Atlas of Ages</a><a href="index.html" data-lang="ja">← めぐる世界史</a><button type="button" onclick="toggleLang()"><span data-lang="en">日本語</span><span data-lang="ja">English</span></button></div>
+<main data-lang="en">
+<header><h1>Support</h1></header>
+<section><h2>Contact</h2><div class="card"><p>If something does not work, if you find a mistake in the history, or if you have a request, please write to <a href="mailto:nao22c@icloud.com">nao22c@icloud.com</a>. We usually reply within a few days.</p><p>It helps if you tell us:</p><ul><li>Your device and iOS version</li><li>The app version (shown in Settings in the app)</li><li>What you did and what happened</li><li>For a mistake in the history: the state, scene or question, and a source if you have one</li></ul></div></section>
+<section><h2>Questions</h2><div class="card"><h3>What can I use for free?</h3><p>The map, state overviews, wars, people, trade routes and the flag quizzes. The first 4 scenes of each story, the first 3 events of each state’s timeline, and part of the date, map, war and religion quizzes are free as well.</p></div><div class="card"><h3>Is Premium a subscription?</h3><p>No. It is a one-time purchase and does not renew.</p></div><div class="card"><h3>I bought Premium, but it is not active on my new device.</h3><p>Sign in with the same Apple Account, open the app and choose Settings → Restore Purchase.</p></div><div class="card"><h3>How do I get a refund?</h3><p>Purchases are handled by Apple. Please ask at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p></div><div class="card"><h3>Where do the ads appear?</h3><p>At the bottom of the first screens of Learn, Quiz, Progress and Settings. Never on the map, in a story or during a quiz. Premium removes them.</p></div><div class="card"><h3>Can I move my progress to another device?</h3><p>Progress is kept only on your device and is not synced between devices. If you set up a new device from a backup of the old one, it normally comes along.</p></div><div class="card"><h3>A border or a date differs from my textbook.</h3><p>Borders of the past are uncertain, and historians sometimes disagree about dates. See Settings → About the data for how the map was made. If you think something is wrong, please tell us.</p></div><div class="card"><h3>Does it work offline?</h3><p>Histories, stories and quizzes are stored in the app. The background map comes from Apple Maps and needs a connection.</p></div></section>
+
+<div class="links"><a href="support.html">Support</a><a href="privacy-policy.html">Privacy Policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a></div>
+</main>
+<main data-lang="ja">
+<header><h1>サポート</h1></header>
+<section><h2>お問い合わせ</h2><div class="card"><p>うまく動かないとき、歴史の内容に誤りを見つけたとき、ご要望があるときは、<a href="mailto:nao22c@icloud.com">nao22c@icloud.com</a> までメールをお送りください。数日以内に返信します。</p><p>次のことを書き添えていただけると、早く調べられます。</p><ul><li>お使いの機種と iOS のバージョン</li><li>アプリのバージョン（アプリの「設定」に表示されます）</li><li>行った操作と、そのとき起きたこと</li><li>内容の誤りのときは、国・場面・問題の名前と、あれば参考にした資料</li></ul></div></section>
+<section><h2>よくある質問</h2><div class="card"><h3>無料でどこまで使えますか？</h3><p>地図、国の概要、戦争・人物・交易路、国旗クイズが使えます。物語の最初の4場面ずつ、国の年表の最初の3件、年代・地図・戦争・宗教のクイズの一部も無料です。</p></div><div class="card"><h3>プレミアムは毎月お金がかかりますか？</h3><p>いいえ。一度きりの購入で、自動で更新されることはありません。</p></div><div class="card"><h3>新しい端末でプレミアムが使えません</h3><p>同じ Apple アカウントでサインインし、アプリの「設定」→「購入を復元」を押してください。</p></div><div class="card"><h3>返金してもらうには？</h3><p>購入は Apple が扱っています。<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> からお問い合わせください。</p></div><div class="card"><h3>広告はどこに出ますか？</h3><p>学ぶ・クイズ・記録・設定の、それぞれ最初の画面の下に出ます。地図、物語、クイズの出題中には出ません。プレミアムにすると、すべてなくなります。</p></div><div class="card"><h3>学習の記録を別の端末に移せますか？</h3><p>記録は端末の中にだけ保存し、端末どうしの同期はしません。前の端末のバックアップから新しい端末を設定した場合は、ふつう一緒に移ります。</p></div><div class="card"><h3>国境や年が教科書と違います</h3><p>昔の国境にははっきりしないものがあり、年にも複数の説があります。地図の作り方は、アプリの「設定」→「データについて」をご覧ください。誤りと思われるときは、お知らせください。</p></div><div class="card"><h3>オフラインでも使えますか？</h3><p>国の歴史、物語、クイズはアプリの中に入っています。背景の地図は Apple のマップから読み込むため、通信が必要です。</p></div></section>
+
+<div class="links"><a href="support.html">サポート</a><a href="privacy-policy.html">プライバシーポリシー</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約（EULA）</a></div>
+</main>
+<footer>© 2026 nao22c</footer>
+</div>
+</body>
+</html>
