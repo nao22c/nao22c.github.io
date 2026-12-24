@@ -98,6 +98,28 @@
                 border-top: 1px solid var(--border);
                 margin-top: 40px;
             }
+            .table-wrap {
+                overflow-x: auto;
+                margin-top: 10px;
+            }
+            table {
+                width: 100%;
+                min-width: 520px;
+                border-collapse: collapse;
+                font-size: 0.9rem;
+            }
+            th,
+            td {
+                border: 1px solid var(--border);
+                padding: 8px 10px;
+                text-align: left;
+                vertical-align: top;
+                line-height: 1.6;
+            }
+            th {
+                background: var(--bg);
+                font-weight: 600;
+            }
         </style>
     </head>
     <body>
@@ -106,7 +128,7 @@
 
             <header>
                 <h1>プライバシーポリシー</h1>
-                <p class="updated">最終更新日: 2026年11月2日</p>
+                <p class="updated">最終更新日: 2026年12月24日</p>
             </header>
 
             <section>
@@ -125,10 +147,12 @@
                 <h2>2. 取得する情報</h2>
                 <div class="card">
                     <ul>
-                        <li><strong>入力した家計の情報</strong>（給与・ボーナス、預金、支出、出産予定日・休業の予定、控除、車の情報など）— 計算のため。端末内に保存し、当方が受け取ることはありません。利用者が「iCloud にバックアップ」を行った場合は、利用者自身の iCloud にも保存されます（第 5 項）。</li>
+                        <li><strong>入力した家計の情報</strong>（給与・ボーナス、預金、支出、出産予定日・休業の予定、控除、車・住宅・土地、ローン、保険の情報など）— 計算のため。端末内に保存し、当方が受け取ることはありません。iCloud へのバックアップを使う場合は、利用者自身の iCloud にも保存されます（第 5 項）。ウィジェットには、計算結果の要約（月末の残高と次の予定）を端末の中だけで渡します。</li>
+                        <li><strong>書類の写真</strong>（バージョン 1.2 以降）— 納税通知書・保険証券・見積もりなどを、利用者がスキャンするか写真から選んで保管するため。端末内に保存し、iCloud にサインインしている場合は利用者自身の iCloud Drive にも保存します（第 5 項）。当方や広告の会社に送信することはありません。カメラは利用者が許可した場合だけ使い、写真は利用者が選んだものだけを読み込みます。</li>
                         <li><strong>カメラ・写真（レシートの読み取り）</strong> — 支出を記録するときに、利用者が撮影・選択したレシートの画像から、金額・日付・お店の名前を読み取るため。読み取りは端末の中（Apple の Vision）だけで行い、画像を保存したり、当方や外部のサービスに送信したりすることはありません。カメラは利用者が許可した場合だけ使います。</li>
                         <li><strong>広告識別子・利用状況</strong> — 無料版での広告の表示と効果測定のため（第 4 項）。</li>
                         <li><strong>購入状況</strong> — 広告の非表示と、他の端末での購入の復元のため。</li>
+                        <li><strong>通知</strong>（バージョン 1.2 以降）— 利用者が設定でオンにした場合だけ、入金予定日や申請の期限などをお知らせします。通知は端末の中で予約し、その内容を当方に送信することはありません。いつでもオフにできます。</li>
                     </ul>
                 </div>
             </section>
@@ -144,9 +168,28 @@
                             — 無料版での広告配信</li>
                         <li><a href="https://www.revenuecat.com/privacy">RevenueCat</a>
                             — 購入の管理（匿名のユーザー ID と購入情報）</li>
-                        <li>Apple iCloud — 利用者が設定から行うバックアップの保存先（利用者自身の iCloud アカウント）。当方がその内容を見ることはありません。</li>
+                        <li>Apple iCloud — バックアップと書類の写真の保存先（利用者自身の iCloud アカウント）。当方がその内容を見ることはありません。</li>
                         <li>Apple App Store — 決済処理。カード情報を当方が受け取ることはありません。</li>
                     </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>3-2. 外部送信について</h2>
+                <div class="card">
+                    <p>
+                        電気通信事業法の「外部送信規律」に基づき、本アプリが利用者の端末から外部へ送る情報を公表します。
+                    </p>
+                    <div class="table-wrap"><table>
+                        <tr><th>送信先（事業者）</th><th>送信される情報</th><th>利用目的</th></tr>
+                        <tr><td>Google AdMob（Google LLC）</td><td>広告識別子（IDFA。トラッキングを許可した場合のみ）、IP アドレス（おおよその地域の推定に使われることがあります）、端末と OS・アプリの情報、広告の表示やタップの記録、動作の診断情報</td><td>無料版での広告の配信、広告の効果の測定、不正の防止</td></tr>
+                        <tr><td>RevenueCat（RevenueCat, Inc.）</td><td>アプリが自動で作る匿名の識別子、Apple が発行するレシート情報、購入履歴と購入状況、端末と OS・アプリのバージョンの情報</td><td>アプリ内購入の確認、プレミアムの判定と購入の復元</td></tr>
+                        <tr><td>iCloud（Apple Inc.）</td><td>入力した家計の情報、家計簿の記録、支出の種類、書類の写真、バックアップの日時と端末を見分けるための無作為な ID。利用者自身の iCloud アカウントに保存されます</td><td>機種変更やアプリを入れ直したときの復元（iCloud にサインインしている場合）</td></tr>
+                        <tr><td>給付金の案内の出典・サポートなどの Web サイト（各サイトの運営者）</td><td>ページの URL、IP アドレス、端末と OS の情報（通常の Web 閲覧と同じもの）</td><td>ページの表示（リンクをタップしたときだけ）</td></tr>
+                    </table></div>
+                    <p style="margin-top: 10px">
+                        入力した家計の情報と書類の写真を、Google AdMob や RevenueCat に送ることはありません。プレミアムでは広告を読み込みません。
+                    </p>
                 </div>
             </section>
 
@@ -154,7 +197,7 @@
                 <h2>4. 広告について</h2>
                 <div class="card">
                     <p>
-                        無料版では広告を表示します。パーソナライズ広告の利用について App Tracking Transparency の確認が表示されます。許可しない場合も広告は表示されますが、パーソナライズはされません。設定はいつでも端末側で変更できます。入力した家計のデータが広告に使われることはありません。プレミアムでは広告は表示されません。
+                        無料版では広告を表示します。パーソナライズ広告の利用について App Tracking Transparency の確認が表示されます。許可しない場合も広告は表示されますが、パーソナライズはされません。設定は、iPhone の「設定」→「プライバシーとセキュリティ」→「トラッキング」でいつでも変更できます。入力した家計のデータが広告に使われることはありません。プレミアムでは広告は表示されません。
                     </p>
                 </div>
             </section>
@@ -163,7 +206,16 @@
                 <h2>5. 保存期間と削除</h2>
                 <div class="card">
                     <p>
-                        入力した家計のデータは、アプリの「設定 → 最初から入力しなおす」で削除するか、アプリを削除するまで端末内に保存されます。「設定 → バックアップ」で iCloud にバックアップした場合、その内容は利用者自身の iCloud に保存され、同じ Apple アカウントの端末で復元できます。バックアップは自動では行われず、利用者が操作したときだけ保存されます。当方のサーバーには保存していないため、当方で削除すべきデータはありません。
+                        入力した家計のデータは、アプリの「設定 → 最初から入力しなおす」で削除するか、アプリを削除するまで端末内に保存されます。当方のサーバーには保存していないため、当方で削除すべきデータはありません。
+                    </p>
+                    <p style="margin-top: 10px">
+                        <strong>iCloud へのバックアップ</strong> — 入力した内容・家計簿の記録・支出の種類は、利用者自身の iCloud に保存され、同じ Apple アカウントの端末で復元できます。バージョン 1.2 以降は、iCloud にサインインしている場合、アプリを閉じたときに内容が変わっていれば自動でバックアップします。自動のバックアップは「設定 → バックアップ」でいつでもオフにできます。バージョン 1.1 までは、利用者が操作したときだけ保存されます。
+                    </p>
+                    <p style="margin-top: 10px">
+                        <strong>書類の写真</strong>（バージョン 1.2 以降）— 入力を保存したときに、利用者自身の iCloud Drive にも保存されます。アプリで写真を削除して保存すると、端末と iCloud Drive の両方から削除されます。
+                    </p>
+                    <p style="margin-top: 10px">
+                        「最初から入力しなおす」やアプリの削除で消えるのは、端末の中のデータです。あとから復元できるように、iCloud のバックアップと iCloud Drive の書類の写真は、利用者自身の iCloud に残ります。
                     </p>
                 </div>
             </section>
@@ -197,7 +249,7 @@
 
             <header>
                 <h1>Privacy Policy</h1>
-                <p class="updated">Last updated: November 2, 2026</p>
+                <p class="updated">Last updated: December 24, 2026</p>
             </header>
 
             <section>
@@ -216,10 +268,12 @@
                 <h2>2. What we collect</h2>
                 <div class="card">
                     <ul>
-                        <li><strong>Household data you enter</strong> — salaries and bonuses, savings, expenses, due date and leave plans, deductions, car details. Used to run the calculations. Stored on your device; we never receive it. If you choose “Back up to iCloud”, it is also stored in your own iCloud (see section 5).</li>
+                        <li><strong>Household data you enter</strong> — salaries and bonuses, savings, expenses, due date and leave plans, deductions, and details of cars, homes, land, loans and insurance. Used to run the calculations. Stored on your device; we never receive it. If you use iCloud backup, it is also stored in your own iCloud (see section 5). Widgets receive a summary of the results (month-end balances and upcoming items) within your device only.</li>
+                        <li><strong>Document photos</strong> (version 1.2 and later) — to keep tax notices, insurance certificates, quotes and similar documents that you scan or choose from your photos. Stored on your device and, if you are signed in to iCloud, in your own iCloud Drive (see section 5). They are never sent to us or to advertising companies. The camera is used only if you allow it, and the app reads only the photos you choose.</li>
                         <li><strong>Camera and photos (receipt reading)</strong> — to read the amount, date and shop name from a receipt you photograph or choose when logging spending. Reading happens only on your device (Apple Vision). Images are not saved and are never sent to us or any other service. The camera is used only if you allow it.</li>
                         <li><strong>Advertising identifiers and usage data</strong> — to show and measure ads in the free version (see section 4).</li>
                         <li><strong>Purchase status</strong> — to remove ads and restore your purchase on your other devices.</li>
+                        <li><strong>Notifications</strong> (version 1.2 and later) — only if you turn them on in Settings, to remind you of expected payments, application deadlines and similar dates. They are scheduled on your device and their contents are never sent to us. You can turn them off at any time.</li>
                     </ul>
                 </div>
             </section>
@@ -235,9 +289,28 @@
                             — advertising in the free version</li>
                         <li><a href="https://www.revenuecat.com/privacy">RevenueCat</a>
                             — purchase management (an anonymous user ID and purchase information)</li>
-                        <li>Apple iCloud — stores the backups you make from Settings, in your own iCloud account. We cannot see them.</li>
+                        <li>Apple iCloud — stores your backups and document photos in your own iCloud account. We cannot see them.</li>
                         <li>Apple App Store — payment processing. We never see your card details.</li>
                     </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>3-2. Data sent from your device</h2>
+                <div class="card">
+                    <p>
+                        In line with Japan's Telecommunications Business Act, this is the information the app sends from your device to other parties.
+                    </p>
+                    <div class="table-wrap"><table>
+                        <tr><th>Recipient</th><th>Information sent</th><th>Purpose</th></tr>
+                        <tr><td>Google AdMob (Google LLC)</td><td>Advertising identifier (IDFA, only if you allow tracking), IP address (which may be used to estimate your general location), device, OS and app information, ad views and taps, diagnostic information</td><td>Showing ads in the free version, measuring ads, preventing fraud</td></tr>
+                        <tr><td>RevenueCat (RevenueCat, Inc.)</td><td>An anonymous identifier created by the app, receipt information issued by Apple, purchase history and status, device, OS and app version information</td><td>Verifying in-app purchases, unlocking Premium and restoring purchases</td></tr>
+                        <tr><td>iCloud (Apple Inc.)</td><td>Household data you enter, spending records, spending categories, document photos, the backup date and a random ID that tells your devices apart. Stored in your own iCloud account</td><td>Restoring your data on a new iPhone or after reinstalling (if you are signed in to iCloud)</td></tr>
+                        <tr><td>Websites for benefit sources, support and similar pages (each site's operator)</td><td>Page URL, IP address, device and OS information (the same as normal web browsing)</td><td>Showing the page (only when you tap a link)</td></tr>
+                    </table></div>
+                    <p style="margin-top: 10px">
+                        Your household data and document photos are never sent to Google AdMob or RevenueCat. Premium does not load ads.
+                    </p>
                 </div>
             </section>
 
@@ -245,7 +318,7 @@
                 <h2>4. Advertising</h2>
                 <div class="card">
                     <p>
-                        The free version shows ads. Personalised advertising uses the App Tracking Transparency prompt: if you decline, you will still see ads, but they will not be personalised. You can change this at any time in your device settings. Your household data is never used for advertising. Premium shows no ads.
+                        The free version shows ads. Personalised advertising uses the App Tracking Transparency prompt: if you decline, you will still see ads, but they will not be personalised. You can change this at any time in the iPhone Settings app under Privacy &amp; Security → Tracking. Your household data is never used for advertising. Premium shows no ads.
                     </p>
                 </div>
             </section>
@@ -254,7 +327,16 @@
                 <h2>5. Keeping and deleting data</h2>
                 <div class="card">
                     <p>
-                        Your household data stays on your device until you erase it with Settings → Start Over in the app, or delete the app. If you back up with Settings → Backup, the backup is stored in your own iCloud and can be restored on devices signed in to the same Apple Account. Backups are never automatic; they are saved only when you tap the button. We do not store your data on our servers, so there is nothing for us to delete.
+                        Your household data stays on your device until you erase it with Settings → Start Over in the app, or delete the app. We do not store your data on our servers, so there is nothing for us to delete.
+                    </p>
+                    <p style="margin-top: 10px">
+                        <strong>iCloud backup</strong> — your entries, spending records and spending categories are stored in your own iCloud and can be restored on devices signed in to the same Apple Account. From version 1.2, if you are signed in to iCloud, the app backs up automatically when you close it and something has changed. You can turn automatic backup off at any time in Settings → Backup. Up to version 1.1, backups are saved only when you tap the button.
+                    </p>
+                    <p style="margin-top: 10px">
+                        <strong>Document photos</strong> (version 1.2 and later) — when you save your entries, photos are also saved to your own iCloud Drive. If you delete a photo in the app and save, it is removed from both your device and iCloud Drive.
+                    </p>
+                    <p style="margin-top: 10px">
+                        Start Over and deleting the app erase the data on your device. So that you can restore it later, your iCloud backup and the document photos in iCloud Drive remain in your own iCloud.
                     </p>
                 </div>
             </section>
