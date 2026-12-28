@@ -17,6 +17,10 @@
     .back { display: inline-block; color: #0071e3; text-decoration: none; font-size: 14px; margin-bottom: 16px; }
     .updated { font-size: 13px; color: #6e6e73; margin-bottom: 24px; }
     a { color: #0071e3; }
+    h3 { font-size: 1rem; margin: 24px 0 8px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.85rem; }
+    th, td { border: 1px solid #d0d5dd; padding: 8px 10px; text-align: left; vertical-align: top; line-height: 1.6; }
+    th { background: rgba(0, 0, 0, 0.04); white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -26,14 +30,14 @@
   </header>
   <div class="container">
     <a href="index.html" class="back">← Back to Top</a>
-    <p class="updated">Last updated: November 18, 2026</p>
+    <p class="updated">Last updated: December 29, 2026</p>
 
     <p>Thank you for using Shareholder Benefit Log (the "App"). This Privacy Policy explains how your information is handled within the App.</p>
 
     <h2>1. Information We Collect</h2>
     <p>The App (iOS and Android versions) stores the following information entered by the user on your device:</p>
     <ul>
-      <li>Stock ticker codes, company names, purchase dates, share quantities, and acquisition prices</li>
+      <li>Stock ticker codes, company names, purchase dates, share quantities, and acquisition prices (optional)</li>
       <li>Shareholder benefit details, expiration dates, and record dates</li>
       <li>Optional notes such as long-term holding conditions, the date a benefit was used, and an account holder name (for example, a family member) that you enter yourself</li>
       <li>Photos of benefit vouchers that you choose to attach (iOS)</li>
@@ -47,10 +51,22 @@
     <h2>2. Third-Party Services</h2>
     <p>The App communicates with the following third-party services:</p>
     <ul>
-      <li><strong>Yahoo Finance API</strong>: Used to fetch stock prices, financial metrics, and shareholder benefit information. Only ticker codes are transmitted.</li>
       <li><strong>Google AdMob</strong>: Used to serve ads. AdMob may use your device's advertising identifier (IDFA on iOS, Google Advertising ID on Android). On iOS, personalized ads require App Tracking Transparency (ATT) permission.</li>
       <li><strong>RevenueCat</strong>: Used to manage in-app purchases. Only purchase verification is performed; no personal information is collected.</li>
     </ul>
+    <p><strong>Stock prices:</strong> Starting with version 1.5 (iOS), the App no longer retrieves stock prices, financial metrics, or dividend information, and stock price data saved by earlier versions is deleted from the App when version 1.5 is first opened. The list of listed companies and the reference information on shareholder benefits are bundled with the App and are not downloaded. Versions 1.4 and earlier send ticker codes to Yahoo Finance to retrieve this information; please update to the latest version.</p>
+    <p><strong>"See stock price" link:</strong> When you tap this link, your browser opens a web search for the ticker code (Google Search). This happens only when you tap it, and the search is handled under the privacy policy of the website you open.</p>
+
+    <h3>外部送信に関する公表事項（電気通信事業法）</h3>
+    <p>本アプリは、利用者の端末から次の外部の事業者に情報を送信します。</p>
+    <table>
+      <thead><tr><th>送信先</th><th>送信される情報</th><th>利用目的</th></tr></thead>
+      <tbody>
+        <tr><td>Google LLC（Google AdMob）<br><a href="https://policies.google.com/privacy?hl=ja">プライバシーポリシー</a></td><td>広告識別子（iOS では許可した場合のみ）、IP アドレスとそこから推定されるおおよその場所、端末・OS の情報、広告の表示・操作の記録、診断情報</td><td>広告の配信・効果の測定・不正の防止（無料プランのみ）</td></tr>
+        <tr><td>RevenueCat, Inc.<br><a href="https://www.revenuecat.com/privacy/">プライバシーポリシー</a></td><td>アプリ用の匿名の ID、購入の履歴、端末・OS の情報</td><td>アプリ内課金の確認と復元</td></tr>
+      </tbody>
+    </table>
+    <p>利用者が入力した銘柄・優待の情報や写真を、これらの事業者に送信することはありません。</p>
 
     <h2>3. Advertising</h2>
     <p>The App displays ads to free-plan users via Google AdMob. Your device's advertising ID may be used. If you decline ATT permission on iOS, or reset or delete your advertising ID in your Android device settings, non-personalized ads are shown instead.</p>
